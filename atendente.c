@@ -93,8 +93,6 @@ void thread_atendente(void *arg) {
             acionar_analista_e_aguardar();
             pendentes_lng = 0;
         }
-
-        yield_thread();
     }
 
     if (pendentes_lng > 0) {

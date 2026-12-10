@@ -116,7 +116,9 @@ void thread_recepcao(void *arg)
         ++clientes_criados;
         __atomic_add_fetch(&clientes_totais, 1, __ATOMIC_RELAXED);
 
-        yield_thread();
+        if (fila_tamanho() >= 10) {
+            yield_thread();
+        }
     }
 
     if (fd_demanda >= 0) {
