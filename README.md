@@ -2,6 +2,8 @@
 
 Implementação em C (Linux/POSIX) de um simulador de atendimento concorrente utilizando troca de contexto em nível de usuário (`<ucontext.h>`), gerenciamento de processos via `vfork()`/`execl()`, sincronização por semáforos POSIX nomeados e tratamento assíncrono de sinais.
 
+**Slides da Apresentação:** [Acessar apresentação no Google Slides](https://docs.google.com/presentation/d/1Ow2RifNdH9bg_SKXekaI3b548VAc9U7cEEBqRn_DKUQ/edit?usp=sharing)
+
 ---
 
 ## Estrutura dos Módulos
